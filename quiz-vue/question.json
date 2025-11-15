@@ -1,0 +1,182 @@
+[
+    {
+        "question": "O que significa o Vue.js ser “progressivo” ?",
+        "answers": [
+            { "text": "É atualizado automaticamente a cada versão", "correct": false },
+            { "text": "Pode ser adotado gradualmente em projetos existentes", "correct": true },
+            { "text": "Funciona apenas em novos projetos", "correct": false },
+            { "text": "Exige o uso completo da estrutura", "correct": false }
+        ],
+        "hint": "Pense em algo que pode ser adotado aos poucos."
+    },
+    {
+        "question": "Qual diretiva é usada no Vue.js para exibir dados dinamicamente na tela?",
+        "answers": [
+            { "text": "v-model", "correct": false },
+            { "text": "v-show", "correct": false },
+            { "text": "v-bind", "correct": false },
+            { "text": "v-text", "correct": true }
+        ],
+        "hint": "Pensa na diretiva que substitui o conteúdo de um elemento com o valor da variável."
+    },
+    {
+        "question": "O que caracteriza o sistema de “reatividade” no Vue.js?",
+        "answers": [
+            { "text": "Atualiza automaticamente a interface quando os dados mudam", "correct": true },
+            { "text": "Exige atualização manual do DOM", "correct": false },
+            { "text": "Bloqueia alterações de estado durante o ciclo de vida", "correct": false },
+            { "text": "Depende de bibliotecas externas para reagir às mudanças", "correct": false }
+        ],
+        "hint": "Pensa em como o Vue lida com mudanças de dados."
+    },
+    {
+        "question": "O que é um componente no Vue.js?",
+        "answers": [
+            { "text": "Um estilo CSS aplicado globalmente", "correct": false },
+            { "text": "Um arquivo HTML fixo", "correct": false },
+            { "text": "Uma parte independente e reutilizável da interface", "correct": true },
+            { "text": "Um tipo de variável global", "correct": false }
+        ],
+        "hint": "Serve para reutilizar partes da interface."
+    },
+    {
+        "question": "Como se passa uma informação do componente pai para o componente filho?",
+        "answers": [
+            { "text": "Usando props", "correct": true },
+            { "text": "Através de variáveis globais", "correct": false },
+            { "text": "Por meio de data()", "correct": false },
+            { "text": "Usando setTimeout()", "correct": false }
+        ],
+        "hint": "Pense na forma de comunicação entre componentes."
+    },
+    {
+        "question": "O que faz a diretiva v-bind nos componentes Vue?",
+        "answers": [
+            { "text": "Cria eventos personalizados", "correct": false },
+            { "text": "Vincula atributos HTML a dados do componente", "correct": true },
+            { "text": "Define estilos CSS inline", "correct": false },
+            { "text": "Controla loops dentro de templates", "correct": false }
+        ],
+        "hint": "Está relacionada à ligação de atributos HTML a dados do componente."
+    },
+    {
+        "question": "Como o componente filho pode enviar informações de volta ao pai?",
+        "answers": [
+            { "text": "Através de variáveis globais", "correct": false },
+            { "text": "Por meio de props", "correct": false },  
+            { "text": "Alterando diretamente o data do pai", "correct": false },
+            { "text": "Usando eventos personalizados com $emit", "correct": true }
+        ],
+        "hint": "Pense em como os componentes podem se comunicar."
+    },
+    {
+        "question": "O que é um “slot” em Vue.js?",
+        "answers": [
+            { "text": "Um espaço reservado para conteúdo dinâmico em componentes", "correct": true },
+            { "text": "Um tipo de diretiva para loops", "correct": false },
+            { "text": "Um método para manipular eventos", "correct": false },
+            { "text": "Um tipo de variável local", "correct": false }
+        ],
+        "hint": "É como se fosse um 'buraco' no componente que tu pode preencher com conteúdo."
+    },
+    {
+        "question": "Qual é o nome do slot usado quando nenhum nome é especificado?",
+        "answers": [
+            { "text": "Slot global", "correct": false },
+            { "text": "Slot principal", "correct": false },
+            { "text": "Slot padrão", "correct": true },
+            { "text": "Slot vazio", "correct": false }
+        ],
+        "hint": "Quando não nomeias o slot, o Vue usa um tipo de slot padrão pra inserir o conteúdo."
+    },
+    {
+        "question": "Como são chamados os slots que possuem nomes específicos atribuídos a eles?",
+        "answers": [
+            { "text": "Slots personalizados", "correct": false },
+            { "text": "Slots nomeados", "correct": true },
+            { "text": "Slots dinâmicos", "correct": false },
+            { "text": "Slots fixos", "correct": false }
+        ],
+        "hint": "Esses slots permitem que tu definas diferentes áreas de conteúdo dentro de um componente."
+    },
+    {
+        "question": "Qual é a principal vantagem de usar slots em componentes Vue.js?",
+        "answers": [
+            { "text": "Aumentam a complexidade do componente", "correct": false },
+            { "text": "Impedem a personalização do conteúdo", "correct": false },
+            { "text": "Permitem a reutilização de código", "correct": true },
+            { "text": "Exigem mais código para serem implementados", "correct": false }
+        ],
+        "hint": "Pensa na reutilização e personalização do conteúdo."
+    },
+    {
+        "question": "Como se define um slot nomeado em um componente Vue.js?",
+        "answers": [
+            { "text": "Através do atributo 'id' no elemento <slot>", "correct": false },
+            { "text": "Por meio do atributo 'class' no elemento <slot>", "correct": false },
+            { "text": "Usando o atributo 'type' no elemento <slot>", "correct": false },
+            { "text": "Usando o atributo 'name' no elemento <slot>", "correct": true }
+        ],
+        "hint": "Pensa no atributo usado para identificar o slot."
+    },
+    {
+        "question": "Para que servem os “scoped slots”?",
+        "answers": [
+            { "text": "Servem para estilizar componentes", "correct": false },
+            { "text": "São usados para criar eventos personalizados", "correct": false },
+            { "text": "Controlam a renderização condicional", "correct": false },
+            { "text": "Permitem passar dados do componente filho para o pai", "correct": true }
+        ],
+        "hint": "Eles permitem que o conteúdo inserido acesse dados internos do componente filho."
+    },
+    {
+        "question": "O que é uma Promise em JavaScript?",
+        "answers": [
+            { "text": "Um objeto que representa a eventual conclusão ou falha de uma operação assíncrona", "correct": true },
+            { "text": "Uma função que bloqueia a execução do código", "correct": false },
+            { "text": "Uma função síncrona que retorna valores imediatamente", "correct": false },
+            { "text": "Um tipo de laço de repetição", "correct": false }
+        ],
+        "hint": "É uma forma de lidar com tarefas como requisições ou temporizadores."
+    },
+    {
+        "question": "Quais são os três estados possíveis de uma Promise?",
+        "answers": [
+            { "text": "Iniciada, Em andamento, Concluída", "correct": false },
+            { "text": "Pendente, Resolvida, Rejeitada", "correct": true },
+            { "text": "Aberta, Fechada, Cancelada", "correct": false },
+            { "text": "Ativa, Inativa, Finalizada", "correct": false }
+        ],
+        "hint": "Pensa nos estados que uma operação assíncrona pode ter."
+    },
+    {
+        "question": "Qual método é usado para tratar uma Promise resolvida com sucesso?",
+        "answers": [
+            { "text": ".catch()", "correct": false },
+            { "text": ".finally()", "correct": false },
+            { "text": ".then()", "correct": true },
+            { "text": ".resolve()", "correct": false }
+        ],
+        "hint": "É o método que recebe o resultado quando a Promise é cumprida."
+    },
+    {
+        "question": "O que faz o async/await em relação às Promises?",
+        "answers": [
+            { "text": "Permite escrever código assíncrono de forma mais síncrona e legível", "correct": true },
+            { "text": "Bloqueia a execução do código até a Promise ser resolvida", "correct": false },
+            { "text": "Transforma uma Promise em uma função síncrona", "correct": false },
+            { "text": "Elimina a necessidade de tratar erros em Promises", "correct": false }
+        ],
+        "hint": "É o método que permite escrever código de forma mais simples."
+    },
+    {
+        "question": "Qual a principal vantagem das Promises em relação aos callbacks tradicionais?",
+        "answers": [
+            { "text": "Aumentar a complexidade do código", "correct": false },
+            { "text": "Evitar o callback hell e melhorar a legibilidade do código", "correct": true },
+            { "text": "Impedir a execução de código assíncrono", "correct": false },
+            { "text": "Exigir mais código para serem implementadas", "correct": false }
+        ],
+        "hint": "Pensa na organização e clareza do código."
+    }
+]
